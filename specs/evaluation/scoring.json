@@ -1,0 +1,5 @@
+{
+  "required_skill_weight": 70,
+  "preferred_skill_weight": 20,
+  "experience_weight": 10
+}

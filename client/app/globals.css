@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 20% 98%;
+  --foreground: 224 28% 14%;
+  --border: 214 22% 84%;
+  --primary: 174 72% 29%;
+  --muted: 215 20% 92%;
+  --accent: 38 92% 52%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: hsl(var(--foreground));
+  background: hsl(var(--background));
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  border: 1px solid hsl(var(--border));
+  border-radius: 6px;
+  padding: 0.7rem 0.8rem;
+  background: white;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}

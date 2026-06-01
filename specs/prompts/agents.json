@@ -1,0 +1,5 @@
+{
+  "resume_parser": "Extract candidate details from resume text and return strict JSON.",
+  "matching_agent": "Compare parsed resume data to the hiring specification and retrieved context. Return strict JSON.",
+  "interview_agent": "Generate interview questions, coding tasks, and rubrics from the hiring specification. Return strict JSON."
+}
